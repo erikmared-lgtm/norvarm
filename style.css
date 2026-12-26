@@ -66,3 +66,21 @@ fieldset.lage[hidden]{display:none}
 /* brunn: droppe i stället för sol */
 .drop{width:18px;height:22px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:#2B7BB9;box-shadow:0 0 0 4px #2b7bb955;display:inline-block;margin-right:8px;vertical-align:middle}
 .split{margin-top:20px}
+
+/* Gemensamt veckobrev (nyhetsbrevsanmälan) */
+.nlb{background:#fff;border-radius:14px;padding:24px;box-shadow:0 4px 18px #0e2a4714;border-left:5px solid var(--g);margin:0 0 28px;position:relative;text-align:left}
+.nlb h2{margin:0 0 8px}
+.nlb>p{margin:0 0 12px}
+.nlb .nlform{position:relative}
+.nlb .nlrow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.nlb label{display:block;margin:8px 0;font-weight:600;font-size:.95rem}
+.nlb input[type=email],.nlb select{display:block;width:100%;margin:5px 0 0;padding:11px;border:1px solid #c8cfd8;border-radius:8px;font:inherit;background:#fff}
+.nlb label.c{display:flex;gap:8px;align-items:flex-start;font-weight:400;margin:12px 0}
+.nlb label.c input{width:auto;margin:5px 0 0;flex:none}
+.nlb .btn{width:auto;margin-top:4px}
+.nlb .btn[disabled]{opacity:.6;cursor:not-allowed}
+.nlb .fel{color:#9B1C1C;background:#FDECEC;border-left:4px solid #9B1C1C;padding:8px 12px;font-weight:700;margin:10px 0}
+.nlb .fel[hidden],.nlb .nlform[hidden],.nlb .nltack[hidden]{display:none}
+.nlb label.c span{flex:1 1 auto;min-width:0}
+.nlb .nltack{font-weight:700;color:var(--g);margin:6px 0 0}
+@media (max-width:640px){.nlb .nlrow{grid-template-columns:1fr;gap:4px}.nlb .btn{width:100%}}
